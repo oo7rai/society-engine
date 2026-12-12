@@ -1,4 +1,4 @@
-# Society-Engine
+# Society-Engine (समाज-यन्त्र)
 
 An open architecture for the organisation and operation of human society.
 
